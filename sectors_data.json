@@ -5400,11 +5400,11 @@
             "inst_flow_5d": -156.92,
             "today_return_pct": 0.76,
             "sector": "電子工業",
-            "1w_price_change": 3.37,
-            "1m_price_change": 3.37,
-            "2m_price_change": -3.62,
-            "3m_price_change": -4.77,
-            "4m_price_change": 6.4
+            "1w_price_change": 0.0,
+            "1m_price_change": 0.0,
+            "2m_price_change": 0.0,
+            "3m_price_change": 0.0,
+            "4m_price_change": 0.0
         },
         {
             "stock_id": "2603",
